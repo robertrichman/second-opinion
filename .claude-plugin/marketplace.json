@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "second-opinion",
+  "description": "Cross-model code review for Claude Code.",
+  "owner": {
+    "name": "Robert Richman",
+    "url": "https://github.com/robertrichman"
+  },
+  "plugins": [
+    {
+      "name": "second-opinion",
+      "description": "Codex and Gemini review your work; Claude checks their findings and fixes what's real after one approval.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

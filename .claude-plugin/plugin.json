@@ -1,0 +1,13 @@
+{
+  "name": "second-opinion",
+  "version": "1.0.0",
+  "description": "Have other companies' AI models (OpenAI's Codex, Google's Gemini, optionally your OpenBot agents) review your code. Claude briefs them, checks every finding against the code, fixes what's real after one approval, and sends the fixes back to be verified.",
+  "author": {
+    "name": "Robert Richman",
+    "url": "https://github.com/robertrichman"
+  },
+  "homepage": "https://github.com/robertrichman/second-opinion",
+  "repository": "https://github.com/robertrichman/second-opinion",
+  "license": "MIT",
+  "keywords": ["code-review", "codex", "gemini", "multi-model", "second-opinion"]
+}

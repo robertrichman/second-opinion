@@ -1,0 +1,15 @@
+{
+  "runs_folder": "~/ReviewRuns",
+  "openbot": {
+    "cli": "/Applications/OpenBot.app/Contents/Resources/cli/openbot-cli.mjs",
+    "shared_folder": "~/OpenBot/Shared/review-runs",
+    "agents": [],
+    "timeout": "45m",
+    "new_chat_per_lens": true
+  },
+  "direct": {
+    "reviewers": ["codex", "gemini", "claude"],
+    "timeout_minutes": 40,
+    "claude_api_key_env": "REVIEW_ANTHROPIC_API_KEY"
+  }
+}
